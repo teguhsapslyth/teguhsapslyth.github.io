@@ -4055,3 +4055,42 @@ input, select, textarea {
   padding-left: 40px !important;
   box-sizing: border-box;
 }
+	
+/* MURNI TEGUH HOSPITAL DOCUMENTATION */
+
+.murni-teguh-card {
+    margin-top: 2rem;
+}
+
+.hospital-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    align-items: start;
+}
+
+.hospital-grid img {
+    width: 100%;
+    height: auto !important;
+    max-height: 560px;
+    object-fit: contain !important;
+    object-position: center;
+    border-radius: 8px;
+    background: #f5f5f5;
+}
+
+/* Mobile responsive */
+@media screen and (max-width: 736px) {
+    .hospital-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .hospital-grid img {
+        max-height: none;
+        width: 100%;
+        height: auto !important;
+        object-fit: contain !important;
+    }
+}
+
